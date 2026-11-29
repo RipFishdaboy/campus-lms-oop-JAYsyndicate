@@ -9,6 +9,6 @@ class CoursePortal:
         
     def accept_submission(self, student_name):
         if self.__is_locked:
-            raise ValueError("Error: Deadline has passed. Submission rejected")
+            raise ValueError("Error: Deadline has passed. Submission rejected.")
         else:
-            print(f"Submission accepted for {student_name}")
+            print(f"Submission accepted for {student_name}.")
