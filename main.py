@@ -1,9 +1,9 @@
 from student import StudentProfile
 from portal import CoursePortal
 
-print("--- Campus LMS System ---")
+print("Campus LMS System")
 
-my_student = StudentProfile("Alex", "1234")
+my_student = StudentProfile("Justinas Lekavicius", "2024")
 print(f"Student Created: {my_student.student_name} (ID: {my_student.student_id})")
 
 portal = CoursePortal("Computer Science 3")
