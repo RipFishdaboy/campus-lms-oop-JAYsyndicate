@@ -1,4 +1,4 @@
-from basetask import AcademicTask
+from base_task import AcademicTask
 
 
 class Essay(AcademicTask):
@@ -12,10 +12,11 @@ class Essay(AcademicTask):
         print(f"Essay submitted: {self.title}")
 
     def grade_work(self):
+        self.is_graded = True
         if self.submitted_word_count >= self.__minimum_words:
             return self.max_points
         else:
-            return self.max_points * 0.20
+            return self.max_points * 0.80
 
     def get_details(self):
-        print(f"[ESSAY] {self.title} - Max Points: {self.max_points}")
+        print(f"[ESSAY] {self.title} - Max Points: {self.max_points} Min Words: {self.__minimum_words} Submitted Words: {self.submitted_word_count} Graded: {self.is_graded}")
